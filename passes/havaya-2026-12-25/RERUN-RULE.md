@@ -74,3 +74,11 @@ The files mark sections very unevenly: some headings enclose two lines, others a
 Overlap with the first pass, measured by script before reading: one line in one unit (Kuntres HaHitpa'alut)
 carries a phrase quoted in the first-pass sections; no unit comes near the one-quarter limit, so nothing was
 redrawn.
+
+## A second Sefer HaChakirah unit, added after the first was read
+
+The first Sefer HaChakirah unit fell in `הוספה ג`, which its reader found to be an editor's dictionary of Hebrew
+roots with page references, not the book's argument. Read strictly, the saved prediction fails on it, and that
+is what the outcome records. Because a dictionary cannot show how the book reasons, one more unit is drawn from
+the body of the book only (the part headed `דרך אמונה`, file lines 14-796), with the same seed and the key
+`K-P2`, by the same unit rule. It is reported as a second, later test and does not replace the first.
