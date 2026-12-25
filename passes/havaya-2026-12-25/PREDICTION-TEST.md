@@ -26,3 +26,13 @@ questions (`reader_brief` as used in the rerun). Every quoted phrase is checked 
 A prediction that cannot be judged from the unit is reported as not testable, not as held.
 M3 is the clause that bears on what would change my mind: if either book meets D1, the double description is
 not Chabad's own in this sample.
+
+## Units as drawn (before reading)
+
+| Key | Book | Drawn line | Unit lines | Size | Where |
+|---|---|---|---|---|---|
+| P-DM | Derekh Mitzvotekha | 413 | 413-414 | 9,932 characters | window inside the section on the root of the commandment of prayer (section lines 378-437) |
+| P-ME | Meor Einayim | 588 | 581-599 | 9,965 characters | window inside the section on Miketz (section lines 576-599) |
+| P-MD | Maggid Devarav LeYaakov | 215 | 211-226 | 2,874 characters | short numbered sections joined, from `פרק כו` |
+
+All three fell in the body of their books, so no second draw is made.
