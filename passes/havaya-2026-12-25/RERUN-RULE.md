@@ -62,3 +62,15 @@ The files mark sections very unevenly: some headings enclose two lines, others a
 - **Readers.** Each unit is read whole by a reader that has not been shown the hypotheses, and answers the same
   fixed questions. Every Hebrew phrase a reader reports is checked by script against the unit, letter for letter,
   before it is used.
+
+## The units as drawn (`RERUN-UNITS.tsv`), with two things noticed and left as they fell
+
+- **Toras Shalom.** The section headings show this file is the Rebbe Rashab's responsa, arranged by the parts of
+  the Shulchan Arukh, not his talks. Responsa were meant to be left out by genre. The title misled the pool; the
+  draw stands, and the unit is read as drawn.
+- **Derishot BeInyanei HaMalachim.** The marker pattern caught a bracketed word, not a section number. The unit
+  is the run of lines the rule produced and is treated as a window, not as a complete section.
+
+Overlap with the first pass, measured by script before reading: one line in one unit (Kuntres HaHitpa'alut)
+carries a phrase quoted in the first-pass sections; no unit comes near the one-quarter limit, so nothing was
+redrawn.
