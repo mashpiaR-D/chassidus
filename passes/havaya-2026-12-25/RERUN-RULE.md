@@ -29,3 +29,18 @@ held-out unit is opened.
 **Three lines to read in any case,** because the first pass could not settle them: Sha'arei HaYichud VeEmunah
 line 373 whole; the Guide file lines 456-459; and the Likkutei Torah line the release's second quote check gives
 for `כח הפלא לחבר שני הפכים בנושא אחד` (line 3614 in that check's copy).
+
+## Change of source, recorded before the draw (same day)
+
+The text server never connected. The owner pointed to the books in his Drive instead. The rule above stands, with
+"the server's own list of works" replaced by the Drive catalogue: 174 Hebrew files of the foundations library
+(folders 01-10) and 85 Hebrew files of the Chabad corpus. Only file titles were seen before the draw. Pools, and
+what was left out by genre or as possibly reserved, are written at the top of `rerun_draw.py`. The draw is in
+`RERUN-DRAW.tsv`. Drive file ids are kept out of this repository, and so is the text of the books, several of
+which carry a publisher's notice against redistribution; only short quotations with line numbers are recorded.
+
+Not available in the Drive: Likkutei Moharan (so that half of the saved prediction is untested), Hemshech Samach
+Vav and the Piaseczno books under any title that could be found.
+
+Reserved material in the Drive, none of it opened: the folders "CPT test results" and "1:5 Evaluation", and files
+named heldout, holdout, bench, eval or test.

@@ -1,0 +1,32 @@
+A	DISCOVERY	Tanya
+A	HELD OUT 	Torah-Ohr
+#	A Alter Rebbe: pool of 3
+B	DISCOVERY	Kuntres-HaHitpaalut
+B	HELD OUT 	Shaarei-Orah
+#	B Mitteler Rebbe: pool of 6
+C	DISCOVERY	Shaarei HaYichud VeEmunah (R. Aharon of Strashelye)
+C	HELD OUT 	Shaarei Avodah (R. Aharon of Strashelye)
+#	C R. Aharon of Strashelye: pool of 2
+D	DISCOVERY	Toras-Shalom
+D	HELD OUT 	Kuntres-HaAvodah
+#	D Rebbe Rashab: pool of 5
+E	DISCOVERY	Hayom-Yom
+E	HELD OUT 	Igros-Kodesh-Alter-Rebbe
+#	E Letters and conduct: pool of 9
+F	DISCOVERY	Irin Kadishin Tlitaa
+F	HELD OUT 	Irin Kadishin Tinyana
+#	F Non-Chabad Chassidus: pool of 41
+G	DISCOVERY	Kuzari
+G	HELD OUT 	Akeidat Yitzchak part 1 of 2
+#	G Philosophy: pool of 13
+H	DISCOVERY	Zohar part 2 of 3
+H	HELD OUT 	Zohar part 3 of 3
+#	H Zohar and Tikkunim: pool of 5
+I	DISCOVERY	Derishos BeInyanei Malachim (Ramak)
+I	HELD OUT 	Pardes Rimmonim
+#	I Ibn Gabbai and Ramak: pool of 10
+J	DISCOVERY	Shenei Luchot HaBerit (Shelah) part 1 of 2
+J	HELD OUT 	Gur Aryeh on Shemot
+#	J Maharal and Shelah: pool of 20
+K	PREDICTION	Sefer-HaChakirah
+#	Likkutei Moharan is named in the saved prediction but is not in the Drive, so that half is not tested.
