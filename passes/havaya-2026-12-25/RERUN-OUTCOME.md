@@ -2,7 +2,7 @@
 
 Question: what conception of reality makes Chassidic reasoning possible in the first place?
 
-Source: the Hebrew books in the owner's Drive. 21 blind units from 20 books in ten strata (ten discovery, ten
+Source: the Hebrew books in the owner's Drive. 21 blind units from 21 books in ten strata (ten discovery, ten
 held out, one for Sefer HaChakirah), one more Sefer HaChakirah unit drawn later, and three passages the rule
 required. Line numbers are those of the Drive files. Each unit was read whole by a reader who had not seen the
 hypotheses. The readers quoted 1,211 Hebrew and Aramaic phrases; a script found every one in the unit at the
@@ -13,13 +13,13 @@ cited line. The record of what was fixed before reading is in `RERUN-RULE.md`, `
 
 No single conception is at work in the Chassidic reasoning that a blind draw turns up.
 
-- Of eleven Chabad units, five state that the world is nothing or without proportion from His side and real
-  from the receiver's side (the "double description" of the first pass). Six reason without it: a letter of
-  communal enactments, letters on a point of marriage law, a month of customs and sayings, a classification of
+- Of twelve Chabad units, five state that the world is nothing or without proportion from His side and real
+  from the receiver's side (the "double description" of the first pass), one of them in a single phrase. Seven reason
+  without it: a homily on charity, a letter of communal enactments, letters on a point of marriage law, a month of customs and sayings, a classification of
   kinds of love, a philosophical proof that the species had a beginning, and a dictionary of roots.
 - Of ten units from outside Chabad or before it, none states it.
 - What recurs across schools and centuries is older than Chassidus: that what is done below moves something
-  above. It is stated in 14 of the 21 units, including both Zohar units, the Ramak, and the Shelah.
+  above. It is stated in 14 of the 22 units, including both Zohar units, the Ramak, and the Shelah.
 
 So the first pass's answer described one kind of Chabad writing, the treatise or discourse on unity, and the
 collection's manuscripts had been chosen from that kind.
@@ -40,7 +40,7 @@ collection's manuscripts had been chosen from that kind.
 | A4: R. Aharon names the purpose on the lower side | Held. Sha'arei Avodah 356 `להמשיך אור אין סוף ברוך הוא דייקא בבחינת היש`. |
 
 "What would change my mind", third clause ("against both: held-out Chabad sections that reason with neither")
-was met by six of eleven Chabad units.
+was met by seven of twelve Chabad units.
 
 ## The three required passages
 
@@ -120,7 +120,7 @@ Derekh Mitzvotekha, Meor Einayim and Maggid Devarav LeYaakov are in the Drive an
 ## Limits
 
 - Units are windows of about two to twelve thousand characters. Most begin or end inside an argument.
-- 21 units cannot bear a rate. "Five of eleven" is a count, not a frequency.
+- 22 units cannot bear a rate. "Five of twelve" is a count, not a frequency.
 - Stratum F drew two volumes of one Ruzhin work. They are one family.
 - Toras Shalom is a volume of responsa; the title misled the pool.
 - Kuntres HaAvodah is uncorrected OCR. The Guide and the Kuzari were read in Hebrew translation.
