@@ -44,3 +44,21 @@ Vav and the Piaseczno books under any title that could be found.
 
 Reserved material in the Drive, none of it opened: the folders "CPT test results" and "1:5 Evaluation", and files
 named heldout, holdout, bench, eval or test.
+
+## Unit size, fixed after seeing only the shape of the files (line counts and heading counts, no text)
+
+The files mark sections very unevenly: some headings enclose two lines, others a whole part of a book. So:
+
+- **Section** means the span from the nearest marker line at or before the drawn line to the next marker line.
+  Marker lines are Markdown headings of any level, whole-line bracketed titles, and lines that open with a
+  bracketed Hebrew number. Scan-page markers are not sections.
+- **Too short** (under 1,500 characters): the following sections are added until the unit reaches 1,500.
+- **Too long** (over 12,000 characters): the unit is a run of whole lines inside the section, starting at the
+  drawn line and running forward to 12,000 characters, or backward from the section's end if the drawn line is
+  too near it. Such a unit is reported as a window inside a longer section, and what would have to be read next
+  is said.
+- **No markers:** the drawn line and the 39 after it, with the same 12,000-character limit.
+- **Line draw:** `random.Random("20261226:" + key)`, uniform over the non-empty lines after the file header.
+- **Readers.** Each unit is read whole by a reader that has not been shown the hypotheses, and answers the same
+  fixed questions. Every Hebrew phrase a reader reports is checked by script against the unit, letter for letter,
+  before it is used.
